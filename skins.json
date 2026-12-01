@@ -566,6 +566,16 @@
       }
      ],
      "name": ""
+    },
+    {
+     "id": "aldous_009",
+     "skin_name": "Annual Star",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": ""
     }
    ]
   },
@@ -2634,6 +2644,16 @@
        "file": ""
       }
      ],
+     "name": ""
+    },
+    {
+     "id": "badang_011",
+     "skin_name": "Collector",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
      "name": ""
     }
    ]
@@ -9807,6 +9827,16 @@
       }
      ],
      "name": ""
+    },
+    {
+     "id": "grock_012",
+     "skin_name": "FMVP",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": ""
     }
    ]
   },
@@ -11784,6 +11814,16 @@
        "file": ""
       }
      ],
+     "name": ""
+    },
+    {
+     "id": "hayabusa_014",
+     "skin_name": "Starlight",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
      "name": ""
     }
    ]
@@ -13895,6 +13935,16 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "kagura_012",
+     "skin_name": "Legend",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": ""
     }
    ]
   },
@@ -15649,6 +15699,16 @@
        "file": ""
       }
      ],
+     "name": ""
+    },
+    {
+     "id": "lapu_lapu_007",
+     "skin_name": "Champion",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
      "name": ""
     }
    ]
@@ -17714,6 +17774,16 @@
        "file": ""
       }
      ],
+     "name": ""
+    },
+    {
+     "id": "lylia_007",
+     "skin_name": "Collector",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
      "name": ""
     }
    ]
@@ -24214,6 +24284,16 @@
        "file": ""
       }
      ],
+     "name": ""
+    },
+    {
+     "id": "valentina_007",
+     "skin_name": "Mythic",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
      "name": ""
     }
    ]

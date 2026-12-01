@@ -14895,6 +14895,430 @@
         }
       ],
       "skin_tags": []
+    },
+    {
+      "id": "aldous_aldous_annual_star_upgrade",
+      "hero": "Aldous",
+      "base_name": "Annual Star",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "aldous_basic_to_annualstar",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_basic_to_annualstar.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "aldous_elite_to_annualstar",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_elite_to_annualstar.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "aldous_starlight_to_annualstar",
+          "name": "Starlight",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_starlight_to_annualstar.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "aldous_blazing_to_annualstar",
+          "name": "Blazing Force",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_blazing_to_annualstar.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "aldous_special_to_annualstar",
+          "name": "Special",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_annual_star.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/aldous_special_to_annualstar.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "badang_badang_collector_upgrade",
+      "hero": "Badang",
+      "base_name": "Collector",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "badang_basic_to_collector",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_basic_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_mpl_to_collector",
+          "name": "MPL",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_mpl_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_special_to_collector",
+          "name": "Special",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_special_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_specialarms_to_collector",
+          "name": "Special Arms",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_specialarms_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_pegasus_to_collector",
+          "name": "Pegasus Seiya",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_pegasus_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_sagittarius_to_collector",
+          "name": "Sagittarius Seiya",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_sagittarius_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "badang_zodiac_to_collector",
+          "name": "Zodiac",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/badang_zodiac_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "grock_grock_fmvp_upgrade",
+      "hero": "Grock",
+      "base_name": "FMVP",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "grock_basic_to_fmvp",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_basic_to_fmvp.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "grock_epic_to_fmvp",
+          "name": "Epic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_epic_to_fmvp.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "grock_starlight_to_fmvp",
+          "name": "Starlight",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_starlight_to_fmvp.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "grock_venom_to_fmvp",
+          "name": "V.E.N.O.M.",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_fmvp.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/grock_venom_to_fmvp.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "hayabusa_hayabusa_starlight_upgrade",
+      "hero": "Hayabusa",
+      "base_name": "Starlight",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "hayabusa_basic_to_starlight",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_basic_to_starlight.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "hayabusa_elite_to_starlight",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_elite_to_starlight.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "hayabusa_elitetopup_to_starlight",
+          "name": "Elite (Top-up)",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_elitetopup_to_starlight.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "hayabusa_summer_to_starlight",
+          "name": "Summer",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_summer_to_starlight.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "hayabusa_annualstar_to_starlight",
+          "name": "Annual Star",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_starlight.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/hayabusa_annualstar_to_starlight.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "kagura_kagura_legend_upgrade",
+      "hero": "Kagura",
+      "base_name": "Legend",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "kagura_basic_to_legend",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_basic_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_elite_to_legend",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_elite_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_epic_to_legend",
+          "name": "Epic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_epic_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_special_to_legend",
+          "name": "Special",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_special_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_summer_to_legend",
+          "name": "Summer",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_summer_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_annual_to_legend",
+          "name": "Annual",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_annual_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_luckybox_to_legend",
+          "name": "Lucky Box",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_luckybox_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "kagura_starlight_to_legend",
+          "name": "Starlight",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_legend.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/kagura_starlight_to_legend.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lapu_lapu_lapulapu_champion_upgrade",
+      "hero": "Lapu-Lapu",
+      "base_name": "Champion",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "lapulapu_basic_to_champion",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_basic_to_champion.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lapulapu_elite_to_champion",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_elite_to_champion.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lapulapu_special_to_champion",
+          "name": "Special",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_special_to_champion.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lapulapu_starlight_to_champion",
+          "name": "Starlight",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_champion.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lapulapu_starlight_to_champion.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lylia_lylia_collector_upgrade",
+      "hero": "Lylia",
+      "base_name": "Collector",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "lylia_basic_to_collector",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_basic_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lylia_elite_to_collector",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_elite_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lylia_special_to_collector",
+          "name": "Special",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_special_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lylia_covenant_to_collector",
+          "name": "Covenant",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_covenant_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "lylia_halloween_to_collector",
+          "name": "Halloween",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_collector.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/lylia_halloween_to_collector.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "valentina_valentina_mythic_upgrade",
+      "hero": "Valentina",
+      "base_name": "Mythic",
+      "base_image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+      "backup_script": "",
+      "enabled": true,
+      "targets": [
+        {
+          "id": "valentina_basic_to_mythic",
+          "name": "Basic",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_basic_to_mythic.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "valentina_elite_to_mythic",
+          "name": "Elite",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_elite_to_mythic.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "valentina_starlight_to_mythic",
+          "name": "Starlight",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_starlight_to_mythic.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "valentina_season_to_mythic",
+          "name": "Season",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_season_to_mythic.zip",
+          "type": "upgrade",
+          "enabled": true
+        },
+        {
+          "id": "valentina_msc_to_mythic",
+          "name": "MSC",
+          "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_mythic.png",
+          "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12/valentina_msc_to_mythic.zip",
+          "type": "upgrade",
+          "enabled": true
+        }
+      ]
     }
   ]
 }
