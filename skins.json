@@ -8714,6 +8714,30 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "freya_011",
+     "skin_name": "Ardent Blaze",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/freya_ardent_blaze.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/freya_ardent_blaze.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "freya",
+     "source_skin": 12
+    },
+    {
+     "id": "freya_012",
+     "skin_name": "Blaze of Dawn",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/freya_blaze_of_dawn.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/freya_blaze_of_dawn.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "freya",
+     "source_skin": 13
     }
    ]
   },
@@ -12626,6 +12650,18 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "ixia_006",
+     "skin_name": "Gilded Warden",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/ixia_gilded_warden.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/ixia_gilded_warden.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "ixia",
+     "source_skin": 4
     }
    ]
   },
@@ -13613,6 +13649,18 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "kadita_008",
+     "skin_name": "Katara",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/kadita_katara.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/kadita_katara.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "kadita",
+     "source_skin": 7
     }
    ]
   },
@@ -17108,6 +17156,18 @@
       }
      ],
      "name": ""
+    },
+    {
+     "id": "lukas_003",
+     "skin_name": "Wildfang Reckoner",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/lukas_wildfang_reckoner.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/lukas_wildfang_reckoner.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "Lukas",
+     "source_skin": 3
     }
    ]
   },
@@ -18627,6 +18687,18 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "minotaur_008",
+     "skin_name": "Defiled Lightwarden",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/minotaur_defiled_lightwarden.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/minotaur_defiled_lightwarden.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "minotaur",
+     "source_skin": 7
     }
    ]
   },
@@ -23171,6 +23243,18 @@
       }
      ],
      "name": ""
+    },
+    {
+     "id": "suyou_004",
+     "skin_name": "Frostblade Duelist",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/suyou_frostblade_duelist.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/suyou_frostblade_duelist.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "kaijiacike",
+     "source_skin": 4
     }
    ]
   },
@@ -26176,6 +26260,18 @@
      "name": "",
      "featured": false,
      "tags": []
+    },
+    {
+     "id": "zetian_004",
+     "skin_name": "Empress of the Sands",
+     "image": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/zetian_empress_of_the_sands.png",
+     "script": "https://github.com/WG170320/Resources-/releases/download/skins-2026-12b/zetian_empress_of_the_sands.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source_code": "wuzetian",
+     "source_skin": 4
     }
    ]
   },
